@@ -173,10 +173,10 @@
       <div><label for="anzahl">Anzahl Monteure (ca.)</label><input id="anzahl" name="anzahl_monteure" placeholder="z. B. 4"></div>
       <div><label for="art">Art der Leistung</label>
         <select id="art" name="art_der_leistung">
-          <option>Komplettes Gewerk</option><option>Teilleistung / Bauabschnitt</option><option>Kurzfristige Kapazität</option><option>Noch offen</option>
+          <option value="Komplettes Gewerk">Komplettes Gewerk</option><option value="Teilleistung / Bauabschnitt">Teilleistung / Bauabschnitt</option><option value="Kurzfristige Kapazität">Kurzfristige Kapazität</option><option value="Noch offen">Noch offen</option>
         </select></div>
       <div class="full"><label for="msg">Projektbeschreibung</label><textarea id="msg" name="nachricht" placeholder="Umfang, Dauer, Besonderheiten …"></textarea></div>
-      <div class="full consent"><input type="checkbox" id="ds" name="datenschutz" required><label for="ds" style="font-weight:400">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage einverstanden. *</label></div>
+      <div class="full consent"><input type="checkbox" id="ds" name="datenschutz" value="ja" required><label for="ds" style="font-weight:400">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage einverstanden. *</label></div>
       <div class="full"><button class="btn" type="submit">Anfrage senden →</button></div>
     </form>
   </div>
