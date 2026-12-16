@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 64" width="250" height="64">
-  <rect width="64" height="64" rx="14" fill="#0E2235"/>
-  <path d="M13 19 L22.5 45 L32 27 L41.5 45 L51 19" fill="none" stroke="#F07A2E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="13" cy="19" r="4.2" fill="#0E2235" stroke="#FFFFFF" stroke-width="2.6"/>
-  <circle cx="51" cy="19" r="4.2" fill="#0E2235" stroke="#FFFFFF" stroke-width="2.6"/>
-  <text x="78" y="43" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" letter-spacing="-0.5" fill="#0E2235"><tspan font-weight="500">Wir</tspan><tspan font-weight="800" fill="#F07A2E">Mont</tspan></text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A1F"/><stop offset="1" stop-color="#FFA41B"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#g)"/><path d="M14 21 L23 44 L32 27 L41 44 L50 21" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><text x="78" y="45" font-family="Inter,Segoe UI,Helvetica,Arial,sans-serif" font-size="38" font-weight="800" letter-spacing="-1.5"><tspan fill="#0A0E17">wir</tspan><tspan fill="url(#g)">mont</tspan></text></svg>

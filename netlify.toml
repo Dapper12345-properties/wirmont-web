@@ -1,2 +1,41 @@
 [build]
   publish = "."
+
+[images]
+  remote_images = ["https://images\\.unsplash\\.com/.*"]
+
+[[redirects]]
+  from = "/praca"
+  to = "/praca.html"
+  status = 200
+
+[[redirects]]
+  from = "/impressum"
+  to = "/impressum.html"
+  status = 200
+
+[[redirects]]
+  from = "/datenschutz"
+  to = "/datenschutz.html"
+  status = 200
+
+[[redirects]]
+  from = "/sk/*"
+  to = "/praca"
+  status = 301
+
+[[redirects]]
+  from = "/sk"
+  to = "/praca"
+  status = 301
+
+[[redirects]]
+  from = "/danke.html"
+  to = "/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

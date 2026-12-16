@@ -1,208 +1,129 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WirMont – Nachunternehmer für TGA-Montage | Heizung, Lüftung, Klima, Sanitär, Elektro</title>
-<meta name="claude:search" content="Website of WirMont, a subcontractor for building-services installation (heating, ventilation, air conditioning, plumbing, electrical) in Germany and Austria. Visitors read about trades and collaboration on a contract-for-work basis and send a project request through a form. Dark navy hero with orange accents, service cards, steps and a contact form; a company landing page.">
-<meta name="description" content="WirMont: eingespielte Montagetrupps mit eigenem Vorarbeiter für Heizung, Lüftung, Klima, Kälte, Sanitär und Elektro – deutschlandweit und in Österreich, auf Werkvertragsbasis.">
-<link rel="icon" href="img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WirMont – TGA-Montage als Nachunternehmer | Heizung, Lüftung, Klima, Sanitär</title>
+<meta name="description" content="WirMont montiert Heizung, Lüftung, Klima/Kälte, Sanitär und Elektro als Nachunternehmer auf Werkvertragsbasis – deutschlandweit und in Österreich. Eigene Teams mit Vorarbeiter, alle Nachweise vor Einsatzbeginn.">
+<meta name="theme-color" content="#0A0E17">
+<link rel="icon" href="/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css?v=2">
+<link rel="preload" as="image" href="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1707596830261-9c6138a6dd3b&w=1800&q=70&fm=webp">
 </head>
 <body>
+<header class="site"><div class="wrap">
+<a class="logo" href="/" aria-label="WirMont Startseite"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A1F"/><stop offset="1" stop-color="#FFA41B"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#lgh)"/><path d="M14 21 L23 44 L32 27 L41 44 L50 21" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="w">wir</span><span class="m">mont</span></span></a>
+<nav class="main" id="nav">
+<a href="#leistungen">Leistungen</a><a href="#zusammenarbeit">Zusammenarbeit</a><a href="#nachweise">Nachweise</a><a href="#ablauf">Ablauf</a><a href="#faq">FAQ</a>
+<a class="btn btn-primary" href="#kontakt">Projekt anfragen</a>
+</nav>
+<button class="burger" aria-label="Menü" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
 
-<header class="site">
-  <div class="wrap">
-    <a class="logo" href="/" aria-label="WirMont Startseite"><img src="img/logo.svg" alt="WirMont"></a>
-    <button class="menu-toggle" aria-label="Menü" onclick="document.querySelector('nav.main').classList.toggle('open')">☰</button>
-    <nav class="main">
-      <a href="#leistungen">Leistungen</a>
-      <a href="#zusammenarbeit">Zusammenarbeit</a>
-      <a href="#ablauf">Ablauf</a>
-      <a href="#kontakt">Kontakt</a>
-      <a href="sk/">Práca (SK)</a>
-      <a class="btn" href="#kontakt">Projekt anfragen</a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero">
-  <svg class="hero-lines" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g fill="none" stroke="#F07A2E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M40 80 H300 V260 H560"/>
-      <path d="M40 180 H200 V420 H480 V560"/>
-      <path d="M120 600 V500 H360 V340 H600"/>
-    </g>
-    <g fill="#0E2235" stroke="#fff" stroke-width="6">
-      <circle cx="300" cy="80" r="14"/><circle cx="300" cy="260" r="14"/><circle cx="200" cy="420" r="14"/><circle cx="480" cy="420" r="14"/><circle cx="360" cy="340" r="14"/>
-    </g>
-  </svg>
-  <div class="wrap">
-    <span class="eyebrow">Nachunternehmer für TGA-Montage</span>
-    <h1>Wir montieren.<br><span>Sie bauen weiter.</span></h1>
-    <p class="lead">Eingespielte Montagetrupps mit eigenem Vorarbeiter für Heizung, Lüftung, Klima, Kälte, Sanitär und Elektro – deutschlandweit und in Österreich, auf Werkvertragsbasis.</p>
-    <div class="ctas">
-      <a class="btn" href="#kontakt">Projekt anfragen →</a>
-      <a class="btn ghost" href="#leistungen">Leistungen ansehen</a>
-    </div>
-    <div class="usps">
-      <div class="usp"><b>Komplett oder Teilleistung</b><small>ganzes Gewerk, Bauabschnitt oder Spitzenlast</small></div>
-      <div class="usp"><b>Eigener Vorarbeiter</b><small>Ihr Ansprechpartner auf der Baustelle</small></div>
-      <div class="usp"><b>All-in kalkuliert</b><small>inkl. Anfahrt, Unterkunft und Werkzeug</small></div>
-      <div class="usp"><b>Ab Februar 2027</b><small>freie Kapazitäten deutschlandweit</small></div>
-    </div>
-  </div>
+<section class="hero" style="padding:0">
+<img class="bg" src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1707596830261-9c6138a6dd3b&w=1800&q=70&fm=webp" alt="" fetchpriority="high">
+<div class="wrap">
+<div class="eyebrow">Nachunternehmer für TGA-Montage</div>
+<h1>Wir montieren.<br><span class="grad-text">Sie bauen weiter.</span></h1>
+<p class="lead">Eingespielte Monteurteams für Heizung, Lüftung, Klima, Sanitär und Elektro – auf Werkvertragsbasis, mit eigenem Vorarbeiter und allen Nachweisen vor Einsatzbeginn.</p>
+<div class="cta"><a class="btn btn-primary" href="#kontakt">Projekt anfragen →</a><a class="btn btn-ghost" href="https://wa.me/421949090965?text=Hallo%20WirMont%2C%20ich%20habe%20eine%20Anfrage%20zu%20einem%20Projekt." target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8z"/><path d="M8.6 8.2c.2 3.3 3.8 7 7.2 7.2l1.3-1.4-2.1-1.2-1 .9c-1.2-.6-2.6-2-3.2-3.2l.9-1-1.2-2.1z" fill="currentColor" stroke="none"/></svg> WhatsApp</a></div>
+<div class="chips"><span class="chip"><i></i>Freistellung § 48b EStG</span><span class="chip"><i></i>A1 für jeden Monteur</span><span class="chip"><i></i>Betriebshaftpflicht</span><span class="chip"><i></i>Deutschland &amp; Österreich</span></div>
+</div>
 </section>
 
-<section id="leistungen">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Leistungen</span>
-      <h2>Fünf Gewerke. Ein Nachunternehmer.</h2>
-      <p class="lead">Wir übernehmen die Montage – Sie stellen das Material und behalten die Projektsteuerung.</p>
-    </div>
-    <div class="grid g3">
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 5 6.5 5 10a5 5 0 0 1-10 0c0-3.5 2-6 5-10z"/><path d="M12 13v4"/></svg></div>
-        <h3>Heizungsmontage</h3>
-        <ul><li>Rohrleitungen, Verteiler, Heizkörper</li><li>Flächenheizung</li><li>Wärmepumpen und Kesselanbindung</li></ul>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 8h12a3 3 0 1 0-3-3"/><path d="M3 12h16a3 3 0 1 1-3 3"/><path d="M3 16h8"/></svg></div>
-        <h3>Lüftungsmontage</h3>
-        <ul><li>Lüftungskanäle und Wickelfalzrohr</li><li>Lüftungsgeräte und Brandschutzklappen</li><li>Dämmung und Abhängung</li></ul>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5L4.9 17.5"/></svg></div>
-        <h3>Klima &amp; Kälte</h3>
-        <ul><li>Split- und VRF-Systeme</li><li>Kälteleitungen (Kupfer)</li><li>Kondensat und Inbetriebnahme-Vorbereitung</li></ul>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h6v6H5z"/><path d="M11 7h6a3 3 0 0 1 3 3v10"/><path d="M17 20h6"/></svg></div>
-        <h3>Sanitärmontage</h3>
-        <ul><li>Trinkwasser- und Abwasserleitungen</li><li>Vorwandinstallation</li><li>Endmontage Sanitärobjekte</li></ul>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
-        <h3>Elektromontage</h3>
-        <ul><li>Kabeltrassen und Leitungsverlegung</li><li>Unterverteilungen</li><li>Rohinstallation und Endmontage</li></ul>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <h3>Kurzfristige Verstärkung</h3>
-        <ul><li>Engpass oder Terminverzug?</li><li>Trupps mit Vorarbeiter</li><li>Einsatz nach Absprache auch kurzfristig</li></ul>
-      </div>
-    </div>
-    <p class="note">Baustellendokumentation inklusive: Bautagebuch, Aufmaß und Druckprotokolle nach Ihren Vorgaben.</p>
-  </div>
-</section>
+<div class="facts"><div class="wrap">
+<div class="fact"><b class="grad-text">5</b><span>Gewerke aus einer Hand</span></div>
+<div class="fact"><b>24 h</b><span>Rückmeldung auf jede Anfrage</span></div>
+<div class="fact"><b>DE + AT</b><span>Einsatzgebiet</span></div>
+<div class="fact"><b>1</b><span>Ansprechpartner vom Angebot bis zur Abnahme</span></div>
+</div></div>
 
-<section id="zusammenarbeit" class="alt">
-  <div class="wrap model">
-    <div>
-      <span class="eyebrow">Zusammenarbeit</span>
-      <h2>Klar geregelt – auf Werkvertragsbasis.</h2>
-      <p class="lead">Wir übernehmen definierte Montageleistungen in eigener Verantwortung. Unsere Trupps arbeiten unter der Leitung unseres eigenen Vorarbeiters.</p>
-      <ul class="checklist">
-        <li><b>Abrechnung nach Wahl:</b> Pauschale, Einheitspreis nach Aufmaß oder Stundenlohnarbeiten</li>
-        <li><b>All-in:</b> Anfahrt, Unterkunft und Handwerkzeug sind enthalten</li>
-        <li><b>Material</b> stellt der Auftraggeber – wir konzentrieren uns auf die Montage</li>
-        <li><b>Unterlagen:</b> A1-Bescheinigungen; Freistellungsbescheinigung nach § 48b EStG ist beantragt</li>
-        <li><b>Ein Ansprechpartner</b> für Planung, Einsatz und Abrechnung</li>
-      </ul>
-    </div>
-    <div class="panel">
-      <h3>Auf einen Blick</h3>
-      <dl>
-        <dt>Gewerke</dt><dd>Heizung, Lüftung, Klima, Kälte, Sanitär, Elektro</dd>
-        <dt>Trupps</dt><dd>2–6 Monteure mit Vorarbeiter</dd>
-        <dt>Einsatzgebiet</dt><dd>Deutschland und Österreich</dd>
-        <dt>Verfügbar ab</dt><dd>Februar 2027</dd>
-        <dt>Vertragsform</dt><dd>Werkvertrag (Nachunternehmer)</dd>
-        <dt>Antwortzeit</dt><dd>in der Regel innerhalb eines Werktags</dd>
-      </dl>
-    </div>
-  </div>
-</section>
+<section id="leistungen"><div class="wrap">
+<div class="sec-head rv"><div><div class="eyebrow">Leistungen</div><h2>Alle TGA-Gewerke.<br>Komplett oder in Teilen.</h2></div>
+<p>Sie bestimmen den Umfang: ein ganzes Gewerk, ein Bauabschnitt oder kurzfristige Verstärkung Ihrer eigenen Mannschaft.</p></div>
+<div class="services"><article class="svc rv"><img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1650551182991-b07558247564&w=900&q=70&fm=webp" alt="Heizung" loading="lazy"><div class="in"><div class="num">01</div><h3>Heizung</h3><p>Wärmeerzeuger, Verteiler, Fußbodenheizung, Heizkörper, Druckprüfung.</p></div></article><article class="svc rv"><img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1708005383082-3a0e5e79a347&w=900&q=70&fm=webp" alt="Lüftung" loading="lazy"><div class="in"><div class="num">02</div><h3>Lüftung</h3><p>RLT-Zentralen, Rechteck- und Wickelfalzkanäle, Auslässe, Brandschutzklappen.</p></div></article><article class="svc rv"><img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1698479603408-1a66a6d9e80f&w=900&q=70&fm=webp" alt="Klima & Kälte" loading="lazy"><div class="in"><div class="num">03</div><h3>Klima & Kälte</h3><p>Split- und VRF-Systeme, Kupferleitungen, Hartlöten, Dämmung.</p></div></article><article class="svc rv"><img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768321918210-a775e4c88f08&w=900&q=70&fm=webp" alt="Sanitär" loading="lazy"><div class="in"><div class="num">04</div><h3>Sanitär</h3><p>Trinkwasser, Abwasser, Grundleitungen, Vorwand und Pressfitting.</p></div></article><article class="svc rv"><img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1768321913920-d3ac011e0683&w=900&q=70&fm=webp" alt="Elektro" loading="lazy"><div class="in"><div class="num">05</div><h3>Elektro</h3><p>Kabeltrassen, Leitungsverlegung und Anschlüsse für die TGA-Gewerke.</p></div></article><article class="svc text rv"><div class="in"><div class="num" style="color:#fff">06</div><h3>Kurzfristige Verstärkung</h3><p>Ihr Bauabschnitt hängt? Wir stellen eingespielte Teams für Spitzen und Terminengpässe.</p><p style="margin-top:18px"><a class="btn btn-dark" href="#kontakt">Kapazität anfragen →</a></p></div></article></div>
+</div></section>
 
-<section id="ablauf">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Ablauf</span>
-      <h2>In vier Schritten auf der Baustelle.</h2>
-    </div>
-    <div class="steps">
-      <div class="step"><h3>Anfrage</h3><p>Sie schicken uns Baustelle, Gewerk, Umfang und Zeitraum – gern mit Plänen oder LV.</p></div>
-      <div class="step"><h3>Angebot</h3><p>Sie erhalten ein klares Angebot, in der Regel innerhalb eines Werktags.</p></div>
-      <div class="step"><h3>Vorbereitung</h3><p>Werkvertrag, Unterlagen, Unterkunft und Anreise – alles organisieren wir.</p></div>
-      <div class="step"><h3>Montage</h3><p>Unser Vorarbeiter übernimmt die Abstimmung mit Ihrer Bauleitung vor Ort.</p></div>
-    </div>
-  </div>
-</section>
+<section id="zusammenarbeit" class="bg-paper"><div class="wrap split">
+<div class="media rv"><img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1694521787149-ee0b6a3d9f78&w=1000&q=70&fm=webp" alt="Monteur bei der Deckenmontage" loading="lazy"><div class="badge"><b>Eigener Vorarbeiter pro Team</b>Ein fester Ansprechpartner auf Ihrer Baustelle.</div></div>
+<div class="rv">
+<div class="eyebrow">Zusammenarbeit</div>
+<h2>Planbar wie eine eigene Kolonne.</h2>
+<p class="muted" style="font-size:18px">Wir arbeiten als Nachunternehmer auf Werkvertragsbasis – mit klarem Leistungsumfang, festen Ansprechpartnern und sauberer Dokumentation.</p>
+<ul class="checks">
+<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>All-in kalkuliert</b><span>Anreise, Unterkunft und Werkzeug sind im Preis enthalten – keine Nebenkosten-Überraschungen.</span></div></li>
+<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Material vom Auftraggeber</b><span>Sie behalten Lieferanten, Konditionen und Qualität in der Hand.</span></div></li>
+<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Dokumentation inklusive</b><span>Bautagebuch, Druckprüfprotokolle, Aufmaß und Nachträge nach Ihren Vorgaben.</span></div></li>
+<li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Flexibel skalierbar</b><span>Teamgröße passend zum Bauabschnitt – auch für kurzfristige Einsätze.</span></div></li>
+</ul>
+</div>
+</div></section>
 
-<section id="kontakt" class="alt">
-  <div class="wrap contact">
-    <div class="contact-info">
-      <span class="eyebrow">Kontakt</span>
-      <h2>Projekt anfragen</h2>
-      <p class="lead">Beschreiben Sie kurz Ihr Vorhaben – wir melden uns in der Regel innerhalb eines Werktags.</p>
-      <div class="row"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><a href="tel:+421233070850">+421 2 3307 0850</a><br><a href="tel:+421949090965">+421 949 090 965</a></div></div>
-      <div class="row"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><div><a href="mailto:info@wirmont.de">info@wirmont.de</a></div></div>
-      <div class="row"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg><div>Einsatz deutschlandweit und in Österreich</div></div>
-    </div>
+<section id="nachweise" class="bg-ink"><div class="wrap">
+<div class="sec-head rv"><div><div class="eyebrow">Nachweise &amp; Rechtssicherheit</div><h2>Alles geregelt,<br>bevor wir anfangen.</h2></div>
+<p>Als EU-Unternehmen arbeiten wir mit allen Unterlagen, die Generalunternehmer und TGA-Firmen in Deutschland verlangen.</p></div>
+<div class="docs"><div class="doc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><h3>Freistellungsbescheinigung</h3><p>Nach § 48b EStG – kein Abzug von 15 % Bauabzugsteuer für Sie. Kopie erhalten Sie vor Auftragsbeginn.</p></div><div class="doc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></div><h3>A1-Bescheinigung</h3><p>Für jeden Monteur. Die Sozialversicherung ist in der Slowakei geregelt und jederzeit nachweisbar.</p></div><div class="doc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Betriebshaftpflicht</h3><p>Versicherungsnachweis für Ihre Baustelle – vor dem ersten Einsatztag in Ihren Unterlagen.</p></div><div class="doc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 13l-8 8-3-3 8-8-1.3-1.3a4 4 0 0 1-5-5L13 2l1.7 4.3z"/></svg></div><h3>Werkvertrag nach BGB</h3><p>Klarer Leistungsumfang, Abnahme und Gewährleistung. Keine Arbeitnehmerüberlassung.</p></div><div class="doc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6.5A7 7 0 0 0 7 12a7 7 0 0 0 11 5.5M4 10h9M4 14h9"/></svg></div><h3>Reverse-Charge</h3><p>Rechnung ohne deutsche USt. nach § 13b UStG – mit gültiger EU-USt-IdNr. SK2023488973.</p></div><div class="doc rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.3-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .7 3.2 2.4 3.5 5.2"/></svg></div><h3>EU-Unternehmen</h3><p>Eingetragen im Handelsregister Bratislava, Firmensitz in der EU, B2B-Verträge in deutscher Sprache.</p></div></div>
+</div></section>
 
-    <form class="f" name="anfrage" method="POST" action="/danke.html" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="anfrage">
-      <p class="hidden"><label>Nicht ausfüllen: <input name="bot-field"></label></p>
-      <div><label for="firma">Firma *</label><input id="firma" name="firma" required></div>
-      <div><label for="name">Ansprechpartner *</label><input id="name" name="ansprechpartner" required></div>
-      <div><label for="email">E-Mail *</label><input id="email" type="email" name="email" required></div>
-      <div><label for="tel">Telefon</label><input id="tel" type="tel" name="telefon"></div>
-      <div class="full">
-        <label>Gewerk(e)</label>
-        <div class="checks">
-          <label><input type="checkbox" name="gewerk" value="Heizung"> Heizung</label>
-          <label><input type="checkbox" name="gewerk" value="Lüftung"> Lüftung</label>
-          <label><input type="checkbox" name="gewerk" value="Klima/Kälte"> Klima/Kälte</label>
-          <label><input type="checkbox" name="gewerk" value="Sanitär"> Sanitär</label>
-          <label><input type="checkbox" name="gewerk" value="Elektro"> Elektro</label>
-        </div>
-      </div>
-      <div><label for="ort">Bauort / PLZ</label><input id="ort" name="bauort"></div>
-      <div><label for="start">Geplanter Beginn</label><input id="start" name="beginn" placeholder="z. B. März 2027"></div>
-      <div><label for="anzahl">Anzahl Monteure (ca.)</label><input id="anzahl" name="anzahl_monteure" placeholder="z. B. 4"></div>
-      <div><label for="art">Art der Leistung</label>
-        <select id="art" name="art_der_leistung">
-          <option value="Komplettes Gewerk">Komplettes Gewerk</option><option value="Teilleistung / Bauabschnitt">Teilleistung / Bauabschnitt</option><option value="Kurzfristige Kapazität">Kurzfristige Kapazität</option><option value="Noch offen">Noch offen</option>
-        </select></div>
-      <div class="full"><label for="msg">Projektbeschreibung</label><textarea id="msg" name="nachricht" placeholder="Umfang, Dauer, Besonderheiten …"></textarea></div>
-      <div class="full consent"><input type="checkbox" id="ds" name="datenschutz" value="ja" required><label for="ds" style="font-weight:400">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage einverstanden. *</label></div>
-      <div class="full"><button class="btn" type="submit">Anfrage senden →</button></div>
-    </form>
-  </div>
-</section>
+<section id="ablauf"><div class="wrap">
+<div class="sec-head rv"><div><div class="eyebrow">Ablauf</div><h2>Von der Anfrage<br>bis zur Abnahme.</h2></div>
+<p>Kurze Wege, schnelle Entscheidungen. Sie wissen jederzeit, wer auf Ihrer Baustelle arbeitet und wo das Projekt steht.</p></div>
+<div class="steps">
+<div class="step rv"><h3>Anfrage</h3><p>Sie schicken uns Gewerk, Bauort, Zeitraum und gewünschte Teamgröße – per Formular, Telefon oder WhatsApp.</p></div>
+<div class="step rv"><h3>Angebot</h3><p>Innerhalb von 24 Stunden melden wir uns. Danach erhalten Sie ein schriftliches All-in-Angebot.</p></div>
+<div class="step rv"><h3>Vorbereitung</h3><p>Werkvertrag, A1, Freistellung und Versicherungsnachweis liegen vor dem ersten Einsatztag bei Ihnen.</p></div>
+<div class="step rv"><h3>Montage &amp; Abnahme</h3><p>Unser Team montiert mit eigenem Vorarbeiter, dokumentiert sauber und übergibt zur Abnahme.</p></div>
+</div>
+</div></section>
 
-<footer class="site">
-  <div class="wrap">
-    <div class="cols">
-      <div>
-        <img src="img/logo-white.svg" alt="WirMont" style="height:38px;width:auto;margin-bottom:14px">
-        <p>Montage für Heizung, Lüftung, Klima, Kälte, Sanitär und Elektro – als Nachunternehmer auf Werkvertragsbasis.</p>
-      </div>
-      <div>
-        <h4>Kontakt</h4>
-        <ul><li><a href="tel:+421233070850">+421 2 3307 0850</a></li><li><a href="tel:+421949090965">+421 949 090 965</a></li><li><a href="mailto:info@wirmont.de">info@wirmont.de</a></li></ul>
-      </div>
-      <div>
-        <h4>Seiten</h4>
-        <ul><li><a href="#leistungen">Leistungen</a></li><li><a href="#kontakt">Projekt anfragen</a></li><li><a href="sk/">Práca pre montérov (SK)</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul>
-      </div>
-    </div>
-    <div class="legal">
-      <span>© 2026 WirMont – eine Marke der DAPPER PROPERTIES, s.r.o.</span>
-      <span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span>
-    </div>
-  </div>
-</footer>
-</body>
-</html>
+<section class="band"><img src="/.netlify/images?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1778514825784-0659eaf8e7a2&w=1800&q=70&fm=webp" alt="" loading="lazy"><div class="wrap rv">
+<div class="eyebrow">Kapazität gesucht?</div>
+<h2>Sie haben den Auftrag. Wir haben die Monteure.</h2>
+<p style="color:rgba(255,255,255,.75);font-size:19px;max-width:620px;margin-bottom:28px">Schreiben Sie uns, welches Gewerk und wie viele Monteure Sie brauchen. Sie erhalten innerhalb von 24 Stunden eine Rückmeldung.</p>
+<div class="cta" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="#kontakt">Projekt anfragen →</a><a class="btn btn-ghost" href="tel:+421233070850"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h3.5l1.5 5-2.2 1.4a11 11 0 0 0 6.8 6.8L16 14l5 1.5V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg> +421 2 3307 0850</a></div>
+</div></section>
+
+<section id="faq" class="bg-paper"><div class="wrap">
+<div class="sec-head rv"><div><div class="eyebrow">FAQ</div><h2>Häufige Fragen</h2></div></div>
+<div class="faq rv"><details><summary>Wie wird abgerechnet?</summary><p>Nach Aufmaß, Einheitspreisen, pauschal oder nach Stunden – je nach Projekt. Sie erhalten ein schriftliches All-in-Angebot inklusive Anreise und Unterkunft der Monteure.</p></details><details><summary>Wer stellt das Material?</summary><p>In der Regel stellt der Auftraggeber das Material. Werkzeug, Kleingeräte und persönliche Schutzausrüstung bringen unsere Teams mit.</p></details><details><summary>Muss ich Bauabzugsteuer einbehalten?</summary><p>Nein. Mit unserer Freistellungsbescheinigung nach § 48b EStG entfällt der Steuerabzug von 15 %. Die Kopie erhalten Sie vor Auftragsbeginn.</p></details><details><summary>Wie verständigen wir uns auf der Baustelle?</summary><p>Jedes Team hat einen Vorarbeiter als festen Ansprechpartner. Pläne, Bautagebuch und Abstimmungen laufen über ihn bzw. direkt über uns.</p></details><details><summary>Wie schnell können Sie starten?</summary><p>Das hängt von Umfang und Teamgröße ab. Schreiben Sie uns Bauort, Beginn und Anzahl der Monteure – Sie erhalten innerhalb von 24 Stunden eine Rückmeldung.</p></details><details><summary>Arbeiten Sie auch in Österreich?</summary><p>Ja. Wir übernehmen Aufträge in ganz Deutschland und in Österreich.</p></details></div>
+</div></section>
+
+<section id="kontakt" class="bg-ink"><div class="wrap contact">
+<div class="cinfo rv">
+<div class="eyebrow">Kontakt</div>
+<h2>Erzählen Sie uns von Ihrem Projekt.</h2>
+<p class="muted" style="font-size:18px;margin-bottom:24px">Rückmeldung innerhalb von 24 Stunden – auf Deutsch.</p>
+<a class="item" href="tel:+421233070850"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h3.5l1.5 5-2.2 1.4a11 11 0 0 0 6.8 6.8L16 14l5 1.5V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><small>Telefon</small><b>+421 2 3307 0850</b></span></a>
+<a class="item wa" href="https://wa.me/421949090965?text=Hallo%20WirMont%2C%20ich%20habe%20eine%20Anfrage%20zu%20einem%20Projekt." target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8z"/><path d="M8.6 8.2c.2 3.3 3.8 7 7.2 7.2l1.3-1.4-2.1-1.2-1 .9c-1.2-.6-2.6-2-3.2-3.2l.9-1-1.2-2.1z" fill="currentColor" stroke="none"/></svg></span><span><small>WhatsApp – schnellster Kontakt</small><b>+421 949 090 965</b></span></a>
+<a class="item" href="mailto:info@wirmont.de"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg></span><span><small>E-Mail</small><b>info@wirmont.de</b></span></a>
+</div>
+<div class="card-form rv">
+<form class="f" name="anfrage" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-ajax data-ok="anfrage-ok" data-sending="Wird gesendet …">
+<input type="hidden" name="form-name" value="anfrage">
+<p class="hp"><label>Nicht ausfüllen: <input name="bot-field"></label></p>
+<div><label for="firma">Firma *</label><input id="firma" name="firma" required autocomplete="organization"></div>
+<div><label for="ap">Ansprechpartner *</label><input id="ap" name="ansprechpartner" required autocomplete="name"></div>
+<div><label for="em">E-Mail *</label><input id="em" type="email" name="email" required autocomplete="email"></div>
+<div><label for="tel">Telefon</label><input id="tel" type="tel" name="telefon" autocomplete="tel"></div>
+<div class="full"><label>Gewerk</label><div class="pills"><label><input type="checkbox" name="gewerk" value="Heizung"><span>Heizung</span></label><label><input type="checkbox" name="gewerk" value="Lüftung"><span>Lüftung</span></label><label><input type="checkbox" name="gewerk" value="Klima/Kälte"><span>Klima/Kälte</span></label><label><input type="checkbox" name="gewerk" value="Sanitär"><span>Sanitär</span></label><label><input type="checkbox" name="gewerk" value="Elektro"><span>Elektro</span></label></div></div>
+<div><label for="ort">Bauort / PLZ</label><input id="ort" name="bauort"></div>
+<div><label for="beg">Geplanter Beginn</label><input id="beg" name="beginn" placeholder="z. B. KW 10 / März"></div>
+<div><label for="anz">Anzahl Monteure (ca.)</label><input id="anz" name="anzahl_monteure" inputmode="numeric"></div>
+<div><label for="art">Art der Leistung</label><select id="art" name="art_der_leistung"><option value="Komplettes Gewerk">Komplettes Gewerk</option><option value="Teilleistung / Bauabschnitt">Teilleistung / Bauabschnitt</option><option value="Kurzfristige Verstärkung">Kurzfristige Verstärkung</option><option value="Noch offen">Noch offen</option></select></div>
+<div class="full"><label for="msg">Projektbeschreibung</label><textarea id="msg" name="nachricht" placeholder="Umfang, Dauer, Besonderheiten …"></textarea></div>
+<div class="full consent"><input type="checkbox" id="ds" name="datenschutz" value="ja" required><label for="ds">Ich habe die <a href="/datenschutz">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben zur Bearbeitung der Anfrage einverstanden. *</label></div>
+<div class="form-err" hidden>Senden fehlgeschlagen. Bitte versuchen Sie es erneut oder schreiben Sie an info@wirmont.de.</div>
+<div class="full"><button class="btn btn-primary" type="submit" style="width:100%">Anfrage senden →</button></div>
+</form>
+<div class="form-ok" id="anfrage-ok" hidden><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h3>Vielen Dank für Ihre Anfrage!</h3><p class="muted">Wir melden uns innerhalb von 24 Stunden bei Ihnen. Eilig? Schreiben Sie uns direkt per <a href="https://wa.me/421949090965" target="_blank" rel="noopener" style="color:var(--acc-d)">WhatsApp</a>.</p></div>
+</div>
+</div></section>
+<footer class="site"><div class="wrap">
+<div class="cols">
+ <div><a class="logo" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A1F"/><stop offset="1" stop-color="#FFA41B"/></linearGradient></defs><rect width="64" height="64" rx="18" fill="url(#lgf)"/><path d="M14 21 L23 44 L32 27 L41 44 L50 21" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="w">wir</span><span class="m">mont</span></span></a><p>TGA-Montage als Nachunternehmer auf Werkvertragsbasis – deutschlandweit und in Österreich.</p></div>
+ <div><h4>Kontakt</h4><ul><li><a href="tel:+421233070850">+421 2 3307 0850</a></li><li><a href="https://wa.me/421949090965">WhatsApp +421 949 090 965</a></li><li><a href="mailto:info@wirmont.de">info@wirmont.de</a></li></ul></div>
+ <div><h4>Rechtliches</h4><ul><li><a href="/impressum">Impressum</a></li><li><a href="/datenschutz">Datenschutz</a></li><li><a href="/praca">Práca pre montérov (SK)</a></li></ul></div>
+</div>
+<div class="legal"><span>© <span data-year>2026</span> WirMont – eine Marke der DAPPER PROPERTIES, s.r.o. · Na piesku 19 · 821 05 Bratislava</span><span>USt-IdNr. SK2023488973</span></div>
+</div></footer><a class="wa-fab" href="https://wa.me/421949090965?text=Hallo%20WirMont%2C%20ich%20habe%20eine%20Anfrage%20zu%20einem%20Projekt." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L3 21l4.4-1.1A9.2 9.2 0 1 0 12 2.8z"/><path d="M8.6 8.2c.2 3.3 3.8 7 7.2 7.2l1.3-1.4-2.1-1.2-1 .9c-1.2-.6-2.6-2-3.2-3.2l.9-1-1.2-2.1z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></a>
+<script src="/main.js?v=2" defer></script>
+</body></html>
