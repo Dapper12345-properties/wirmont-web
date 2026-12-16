@@ -227,3 +227,7 @@ footer.site .legal{display:flex;justify-content:space-between;gap:16px;flex-wrap
 .pipes-bg>.wrap{position:relative;z-index:2}
 .pipes{position:absolute;right:-60px;top:0;height:100%;width:55%;opacity:.13;z-index:0;pointer-events:none}
 @media (max-width:820px){.pipes{width:100%;opacity:.08}}
+.docs.pos .doc{background:#fff;border:1px solid var(--line);color:var(--text)}
+.docs.pos .doc p{color:var(--muted)}
+.docs.pos .doc:hover{border-color:var(--acc)}
+@media (max-width:640px){.hide-m{display:none}}
